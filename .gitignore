@@ -1,0 +1,17 @@
+# Ambiente Virtual
+venv/
+.venv/
+
+# Cache do Python e Pytest
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Relatórios e Evidências locais
+report.html
+*.png
+*.zip
+trace.zip
+
+# Configurações de IDE
+.vscode/
